@@ -32,4 +32,4 @@ Le site tourne sous [SPIP](https://www.spip.net/) et utilise majoritairement les
 
 ## Faire un rapport de bug ou une demande d'amélioration
 
-SI vous avez trouvé un bug ou souhaitez faire une demande d'amélioration pour le site ou le plugin, créez un ticket (issue) (ici)[https://github.com/ccnum/plugin_air_laclasse/issues/new].
+SI vous avez trouvé un bug ou souhaitez faire une demande d'amélioration pour le site ou le plugin, créez un ticket (issue) [ici](https://github.com/ccnum/plugin_air_laclasse/issues/new).
