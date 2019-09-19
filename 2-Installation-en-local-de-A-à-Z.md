@@ -141,9 +141,75 @@ Vérifiez que le champ **Fichier XML du dépôt** contienne bien l'url du dépô
 
 ### Ajouter deux modules d'aide à l'administration
 
-Il est vivement conseillé d'ajouter deux modules pour aider à faire des tests et à organiser le site. IL s'agit des modules :
+Il est vivement conseillé d'ajouter deux modules pour aider à faire des tests et à organiser le site. Il s'agit des modules :
 - Duplicator
 - Vider rubriques
 
 
 ## Importer le dump
+
+Procurez-vous un dump du site courant. Récupérez-le directement sur le site si vous le pouvez
+(_-> Maintenance-> Sauvegarder la base_).
+
+Au final, vous devriez avoir un fichier sqlite. Placez-le dans votre _/var/www/html/ccn/air/tmp/dump_ .
+Crééz ce dossier si celui-ci n'existe pas.
+
+```bash
+sudo mkdir /var/www/html/ccn/air/tmp/dump/
+```
+
+Et pensez bien à lui mettre comme propriétaire apache :
+
+```bash
+sudo chown -R www-data:www-data /var/www/html/ccn/air/tmp/dump/nom_du_fichier_dump.sqlite
+```
+
+Sur votre SPIP fraîchement installé, connectez-vous dans l'[interface](http://localhost/ccn/air/ecrire/) et dirigez-vous
+vers la catégorie _->Maintenance -> Restaurer la base_ . Il devrait normalement apparaître :
+
+![Import du dump de SPIP](https://photos.erasme.org/images/2019/09/19/spip_installation_03_import_dump.png "Import du dump de SPIP")
+
+Cochez la checkbox correspondante et _Restaurer la base_ .
+
+
+#### Importer les images
+
+Connectez-vous sur le serveur du site et récupérez le contenu du dossier *IMG/* . Copiez ces images dans votre
+répertoire du site ce qui devrait être : */var/www/html/ccn/air/IMG/*
+
+Il est possible que vous ayez besoin, au préalable, de modifier les droits.
+
+```bash
+sudo chmod 777 -R /var/www/html/erasme/IMG/
+```
+
+Les images sont prêtes, à présent, il faut activer certaines options en admin. Allez dans _Configuration_->_Fonctions 
+avancées_. Dans la catégorie **Génération de miniatures des images**, choisissez le mode GD2...
+
+![SPIP activation mode image GD2](https://photos.erasme.org/images/2019/09/19/spip_installation_07_images_activation_GD2.png "SPIP activation mode image GD2")
+
+... et choisissez une taille pour les redimensionnements d'image.
+
+![SPIP taille redimensionnement images](https://photos.erasme.org/images/2019/09/19/spip_installation_08_images_taille_miniature.png "SPIP taille redimensionnement images")
+
+Enfin allez dans la catégorie _Maintenance_->_Vider le cache_. Videz-y les caches.
+
+![SPIP vider cacher images](https://photos.erasme.org/images/2019/09/19/spip_installation_09_vide_cache_images.png "SPIP vider cache images")
+
+Vous pouvez à présent retourner sur le [site public](http://localhost/ccn/air/) et choisissez de *Recalculer cette
+page*. **Attention, le chargement sera plus long que d'habitude, SPIP recrééra à la volée toutes les miniatures.** 
+
+## Options et réglages
+
+### Réglage des liens
+
+Lors de votre navigation sur votre version locale du site, vous vous rendrez bien vite compte que les liens ne
+fonctionnent pas. Pour les rendre fonctionnels en dev, vous aurez deux solutions :
+- écrire des règles apache
+- changer une option dans le panneau d'administration
+
+Nous choisirons la solution de facilité et opterons pour le changement d'option. Direction le panneau admin !
+_Configuration_ -> _Configurer les URLs_. Dans la catégorie **Type d’adresses URL**, choisissez l'option
+_URLs Simples_. 
+
+![Option des url de SPIP](https://photos.erasme.org/images/2019/09/19/spip_installation_06_activer_option_url.png)
