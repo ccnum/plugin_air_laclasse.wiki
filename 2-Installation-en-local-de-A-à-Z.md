@@ -14,9 +14,8 @@ Vous souhaitez installer air.laclasse.com en local sur votre machine ? Suivez 
   * [Importer le dump](#Importer-le-dump)
     + [Import de la structure](#Import-de-la-structure)
     + [Importer les images](#Importer-les-images)
-- Options
+- [Options](#Options)
   * [Réglage des liens](#Réglage-des-liens)
-- Modules supplémentaires
 
 # Pré-requis
 
