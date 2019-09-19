@@ -6,7 +6,11 @@ Plusieurs choses sont à préparer :
 - changer les options de début/fin d'année dans le fichier mes_options.php
 - dans l'interface privée du site, dupliquez la rubrique modèle et renommez ce duplicatum avec l'année courante.
 - changer l' année du forum
-- changer annuellement lien espace doc
+- changer annuellement le lien espace doc
+- mettre à jour le prologue et le mot de présentation
+- importer les comptes des nouveaux participants
+- attribuer les droits aux participants sur les nouvelles du chapitre 2
+- renseigner les auteur de chaque chapitre sur toutes les nouvelles
 
 ## Modifier *mes_options.php*
 
@@ -32,8 +36,15 @@ function balise_LECTURE_dist($p) {
 
 Le forum inhérent à chaque année est créé grâce à l'article XXXX-XXXX (années) à la racine de chaque rubrique annuelle XXXX (année)
 
+##  Mettre à jour le prologue et le mot de présentation
+
+Le prologue inhérent à chaque année est créé grâce à l'article Prologue à la racine de chaque rubrique annuelle XXXX (année).
+Le mot de présentation inhérent à chaque année est créé grâce à l'article Présentation à la racine de chaque rubrique annuelle XXXX (année). Il convient de renseigner le texte de présentation et d'ajouter l'image de l'auteur en logo d'article.
+
 ## Liens espace doc
 
 Dans le pied de page du site se trouve un lien *Espace doc*, son url doit être modifiée chaque année (url donnée par Hélène).
 
 La modification se fait dans le fichier _air/footer.html_.
+
+## Importer les comptes des nouveaux participants
