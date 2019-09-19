@@ -22,7 +22,7 @@ sudo apt-get install apache2 php7.2 mysql-server php-mysql php-xml php-gd php-xm
 Crééz votre répertoire de travail sur apache.
 
 ```bash
-sudo mkdir /var/www/html/erasme
+sudo mkdir /var/www/html/ccn/air
 ```
 
 ## Connexion à la base de données
@@ -54,22 +54,22 @@ Allez sur le site de [SPIP](https://www.spip.net/) et [récupérez](http://www.s
 l'installateur. En ligne de commande :
 
 ```bash
-sudo wget -P /var/www/html/erasme/ https://www.spip.net/spip-dev/INSTALL/spip_loader.php
+sudo wget -P /var/www/html/ccn/air/ https://www.spip.net/spip-dev/INSTALL/spip_loader.php
 ```
 
-Mettez apache en propriétaire du dossier erasme :
+Mettez apache en propriétaire du dossier air:
 
 ```bash
-sudo chown -R www-data:www-data /var/www/html/erasme
+sudo chown -R www-data:www-data /var/www/html/ccn/air
 ```
 
 
 
-Ouvrez votre navigateur à [cette adresse](http://localhost/erasme/spip_loader.php) et laissez-vous porter par les 
+Ouvrez votre navigateur à [cette adresse](http://localhost/ccn/air/spip_loader.php) et laissez-vous porter par les 
 instructions.
 
 ![Image d'accueil installation de SPIP](https://photos.erasme.org/images/2019/09/19/spip_installation_01.png "Accueil installation de SPIP")
 
 Vous aurez à renseigner votre utilisateur mySQL, puis créer un utilisateur SPIP qui sera l'admin.
 
-À la toute fin, il est possible que vous ayez une erreur sur le htaccess ([Voir](#htaccess-inopérant)).
+À la toute fin, il est possible que vous ayez une erreur sur le htaccess ([Voir](https://github.com/racine-p-a/megatouille/blob/master/logiciels/spip/spip.md#htaccess-inop%C3%A9rant)).
