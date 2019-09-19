@@ -6,6 +6,11 @@ Vous souhaitez installer air.laclasse.com en local sur votre machine ? Suivez 
 - [Installation de SPIP](#Installation-de-SPIP)
 - [Installation de air](#Installation-de-air)
   * [Installer le squelette](#Installer-le-squelette)
+    + [Pré-requis](#Pré-requis)
+    + [Récupérer le code](#Récupérer-le-code)
+    + [Préparer son espace de travail](#Préparer-son-espace-de-travail)
+    + [Activer le dépôt des modules](#Activer-le-dépôt-des-modules)
+    + [Ajouter deux modules d'aide à l'administration](#Ajouter-deux-modules-daide-à-ladministration)
   * [Importer le dump](#Importer-le-dump)
 - Options
 - Modules supplémentaires
@@ -105,7 +110,7 @@ Vous n'avez plus qu'à récupérer les données depuis le git (**vous devez avoi
 git clone https://github.com/ccnum/plugin_air_laclasse.git air
 ```
 
-##### (Optionnel) Préparer son espace de travail
+### Préparer son espace de travail
 
 Soyons paresseux : déplaçons directement ces fichiers dans apache :
 ```bash
@@ -119,5 +124,26 @@ sudo ln -s /var/www/html/ccn/air/squelettes /home/nomUtilisateur/Projets/ccn/air
 
 Félicitations, vous pouvez dès à présent modifier le code directement dans notre espace de travail et cela sera 
 immédiatement impacté sur le site en local.
+
+### Activer le dépôt des modules
+
+[Ouvrez l'application dans votre navigateur](http://localhost/ccn/air/ecrire) et connectez-vous avec les pseudo
+et mot de passe que vous avez choisi durant l'installation de SPIP.
+
+Une fois connecté, allez dans _Configuration_ -> _Gestion des plugins_ -> _Ajouter des plugins_
+
+Vous devriez avoir un dépôt principal connu mais non importé, il s'agit du dépôt officiel des plugins de SPIP, il
+est capital de l'activer pour récupérer automatiquement les dépendances de notre plugin erasme.
+
+![Activation du dépôt officiel de SPIP](https://photos.erasme.org/images/2019/09/19/spip_installation_05_activer_depot_plugins.png)
+
+Vérifiez que le champ **Fichier XML du dépôt** contienne bien l'url du dépôt et cliquez sur _Ajouter_ 
+
+### Ajouter deux modules d'aide à l'administration
+
+Il est vivement conseillé d'ajouter deux modules pour aider à faire des tests et à organiser le site. IL s'agit des modules :
+- Duplicator
+- Vider rubriques
+
 
 ## Importer le dump
