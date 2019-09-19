@@ -68,7 +68,7 @@ sudo chown -R www-data:www-data /var/www/html/erasme
 Ouvrez votre navigateur à [cette adresse](http://localhost/erasme/spip_loader.php) et laissez-vous porter par les 
 instructions.
 
-![Image d'accueil installation de SPIP](https://photos.erasme.org/image/3uao "Accueil installation de SPIP")
+![Image d'accueil installation de SPIP](https://photos.erasme.org/images/2019/09/19/spip_installation_01.png "Accueil installation de SPIP")
 
 Vous aurez à renseigner votre utilisateur mySQL, puis créer un utilisateur SPIP qui sera l'admin.
 
