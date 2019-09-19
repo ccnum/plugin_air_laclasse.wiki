@@ -3,7 +3,10 @@ Vous souhaitez installer air.laclasse.com en local sur votre machine ? Suivez 
 - [Pré-requis](#pré-requis)
   * [Installation des paquets de base](#Installation-des-paquets-de-base)
   * [Connexion à la base de données](#Connexion-à-la-base-de-données)
-- Installation de SPIP
+- [Installation de SPIP](#Installation-de-SPIP)
+- [Installation de air](#Installation-de-air)
+  * [Installer le squelette](#Installer-le-squelette)
+  * [Importer le dump](#Importer-le-dump)
 - Options
 - Modules supplémentaires
 
@@ -73,3 +76,48 @@ instructions.
 Vous aurez à renseigner votre utilisateur mySQL, puis créer un utilisateur SPIP qui sera l'admin.
 
 À la toute fin, il est possible que vous ayez une erreur sur le htaccess ([Voir](https://github.com/racine-p-a/megatouille/blob/master/logiciels/spip/spip.md#htaccess-inop%C3%A9rant)).
+
+# Installation de air
+
+À présent que SPIP est installé, deux étapes sont à suivre pour installer la CCN :
+* installer le squelette
+* importer le dump
+
+## Installer le squelette
+
+### Pré-requis
+
+À noter que pour récupérer le code proprement, il est recommandé d'utiliser git.
+```bash
+sudo apt-get install git
+```
+
+### Récupérer le code
+
+Déplacez-vous dans votre répertoire de travail.
+```bash
+# Pensez à remplacer votre nom d'utilisateur.
+cd /home/votreNomUtilisateur/Projets
+```
+
+Vous n'avez plus qu'à récupérer les données depuis le git (**vous devez avoir git !**).
+```bash
+git clone https://github.com/ccnum/plugin_air_laclasse.git air
+```
+
+##### (Optionnel) Préparer son espace de travail
+
+Soyons paresseux : déplaçons directement ces fichiers dans apache :
+```bash
+sudo mv /home/nomUtilisateur/Projets/ccn/air /var/www/html/ccn/air/squelettes
+``` 
+
+Et créons un lien symbolique vers notre espace de travail :
+```bash
+sudo ln -s /var/www/html/ccn/air/squelettes /home/nomUtilisateur/Projets/ccn/air
+```
+
+Félicitations, vous pouvez dès à présent modifier le code directement dans notre espace de travail et cela sera 
+immédiatement impacté sur le site en local.
+
+## Importer le dump
