@@ -208,8 +208,6 @@ page*. **Attention, le chargement sera plus long que d'habitude, SPIP recréera 
 
 Copiez le fichier *mes_options.php.dist* du dépôt dans le répertoire /config du site en le renommant *mes_options.php*.
 
-Dans l'interface du site, dupliquez la rubrique modèle et renommez ce duplicatum avec l'année courante.
-
 # Options
 
 ## Réglage des liens
