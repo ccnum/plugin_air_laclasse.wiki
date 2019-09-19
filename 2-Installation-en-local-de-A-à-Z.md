@@ -1,8 +1,8 @@
 Vous souhaitez installer air.laclasse.com en local sur votre machine ? Suivez ce tutoriel pas-à-pas.
 
 - [Pré-requis](#pré-requis)
-  * [Installation des paquets de base](Installation-des-paquets-de-base)
-  * [Connexion à la base de données](Connexion-à-la-base-de-données)
+  * [Installation des paquets de base](#Installation-des-paquets-de-base)
+  * [Connexion à la base de données](#Connexion-à-la-base-de-données)
 - Installation de SPIP
 - Options
 - Modules supplémentaires
