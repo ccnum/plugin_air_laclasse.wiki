@@ -1,1 +1,2 @@
 todo ->ajouter des plugins -> ajouter un dépôt (afin d'avoir le téléchargement automatique des dépendances)
+todo -> déporter la modification des début/fin d'année provenant de mes_options.php dans un endroit plus accessible (voire, au pire, en tête du fichier)
