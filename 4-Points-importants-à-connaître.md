@@ -4,7 +4,8 @@
 
 Plusieurs choses sont à préparer côté dév :
 - changer les options de début/fin d'année dans le fichier mes_options.php
-- changer année du forum
+- dans l'interface privée du site, dupliquez la rubrique modèle et renommez ce duplicatum avec l'année courante.
+- changer l' année du forum
 - changer annuellement lien espace doc
 
 ## Modifier *mes_options.php*
