@@ -8,9 +8,8 @@ Plusieurs choses sont à préparer :
 - changer l' année du forum
 - changer annuellement le lien espace doc
 - mettre à jour le prologue et le mot de présentation
-- importer les comptes des nouveaux participants
-- attribuer les droits aux participants sur les nouvelles du chapitre 2
-- renseigner les auteur de chaque chapitre sur toutes les nouvelles
+- importer les comptes des nouveaux participants et attribuer les droits des participants sur les nouvelles du chapitre 2
+- renseigner les auteurs de chaque chapitre sur toutes les nouvelles
 
 ## Modifier *mes_options.php*
 
@@ -36,7 +35,7 @@ function balise_LECTURE_dist($p) {
 
 Le forum inhérent à chaque année est créé grâce à l'article XXXX-XXXX (années) à la racine de chaque rubrique annuelle XXXX (année)
 
-##  Mettre à jour le prologue et le mot de présentation
+## Le nouveau prologue et le mot de présentation
 
 Le prologue inhérent à chaque année est créé grâce à l'article Prologue à la racine de chaque rubrique annuelle XXXX (année).
 Le mot de présentation inhérent à chaque année est créé grâce à l'article Présentation à la racine de chaque rubrique annuelle XXXX (année). Il convient de renseigner le texte de présentation et d'ajouter l'image de l'auteur en logo d'article.
@@ -47,4 +46,11 @@ Dans le pied de page du site se trouve un lien *Espace doc*, son url doit être 
 
 La modification se fait dans le fichier _air/footer.html_.
 
-## Importer les comptes des nouveaux participants
+## Importer les comptes des nouveaux participants et attribuer les droits des participants sur les nouvelles du chapitre 2
+
+Se connecter sur le compte Laclasse.com de chaque nouveau participant, aller sur la tuile "CCN" puis sur la tuile "AIR". Le compte est alors créé automatiquement sur le site AIR avec un profil de visiteur. 
+Sur l'interface privée du site AIR, se rendre sur la rubrique "Edition" > "auteurs" > lien "Afficher les visiteurs" et modifier le compte pour donner un droit d'administrateur restreint sur la rubrique de la nouvelle pour laquelle il doit écrire le chapitre 2. Pour les enseignants qui ont déjà participé au projet AIR, leur compte existe déjà sur le site AIR mais il faut supprimer les droits sur l'ancienne nouvelle  et restreindre les accès sur la nouvelle sur laquelle chacun travaillera.
+
+## Renseigner les auteurs de chaque chapitre sur toutes les nouvelles
+
+Les articles de 5 chapitres inhérents à chaque nouvelle sont créés grâce aux articles "X(chapitre)-Titre du chapitre à la racine de chaque rubrique de nouvelle (X(nouvelle).Histoire X), elle-mêmes à la racine de chaque rubrique annuelle XXXX (année)Sur les articles des 5 chapitres des 11 nouvelles, il faut retirer l'auteur par défaut et ajouter les comptes de chaque professeur en charge de la publication du chapitre correspondant.
