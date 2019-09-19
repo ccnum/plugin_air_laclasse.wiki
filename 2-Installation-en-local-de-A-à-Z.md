@@ -12,7 +12,10 @@ Vous souhaitez installer air.laclasse.com en local sur votre machine ? Suivez 
     + [Activer le dépôt des modules](#Activer-le-dépôt-des-modules)
     + [Ajouter deux modules d'aide à l'administration](#Ajouter-deux-modules-daide-à-ladministration)
   * [Importer le dump](#Importer-le-dump)
+    + [Import de la structure](#Import-de-la-structure)
+    + [Importer les images](#Importer-les-images)
 - Options
+  * [Réglage des liens](#Réglage-des-liens)
 - Modules supplémentaires
 
 # Pré-requis
@@ -148,6 +151,8 @@ Il est vivement conseillé d'ajouter deux modules pour aider à faire des tests 
 
 ## Importer le dump
 
+### Import de la structure
+
 Procurez-vous un dump du site courant. Récupérez-le directement sur le site si vous le pouvez
 (_-> Maintenance-> Sauvegarder la base_).
 
@@ -172,7 +177,7 @@ vers la catégorie _->Maintenance -> Restaurer la base_ . Il devrait normalement
 Cochez la checkbox correspondante et _Restaurer la base_ .
 
 
-#### Importer les images
+### Importer les images
 
 Connectez-vous sur le serveur du site et récupérez le contenu du dossier *IMG/* . Copiez ces images dans votre
 répertoire du site ce qui devrait être : */var/www/html/ccn/air/IMG/*
@@ -199,9 +204,9 @@ Enfin allez dans la catégorie _Maintenance_->_Vider le cache_. Videz-y les cach
 Vous pouvez à présent retourner sur le [site public](http://localhost/ccn/air/) et choisissez de *Recalculer cette
 page*. **Attention, le chargement sera plus long que d'habitude, SPIP recrééra à la volée toutes les miniatures.** 
 
-## Options et réglages
+# Options
 
-### Réglage des liens
+## Réglage des liens
 
 Lors de votre navigation sur votre version locale du site, vous vous rendrez bien vite compte que les liens ne
 fonctionnent pas. Pour les rendre fonctionnels en dev, vous aurez deux solutions :
