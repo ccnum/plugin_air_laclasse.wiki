@@ -14,6 +14,7 @@ Vous souhaitez installer air.laclasse.com en local sur votre machine ? Suivez 
   * [Importer le dump](#Importer-le-dump)
     + [Import de la structure](#Import-de-la-structure)
     + [Importer les images](#Importer-les-images)
+    + [Derniers ajustements](#Derniers-ajustements)
 - [Options](#Options)
   * [Réglage des liens](#Réglage-des-liens)
 
@@ -201,7 +202,13 @@ Enfin allez dans la catégorie _Maintenance_->_Vider le cache_. Videz-y les cach
 ![SPIP vider cacher images](https://photos.erasme.org/images/2019/09/19/spip_installation_09_vide_cache_images.png "SPIP vider cache images")
 
 Vous pouvez à présent retourner sur le [site public](http://localhost/ccn/air/) et choisissez de *Recalculer cette
-page*. **Attention, le chargement sera plus long que d'habitude, SPIP recrééra à la volée toutes les miniatures.** 
+page*. **Attention, le chargement sera plus long que d'habitude, SPIP recréera à la volée toutes les miniatures.** 
+
+## Derniers ajustements
+
+Copiez le fichier *mes_options.php.dist* du dépôt dans le répertoire /config du site en le renommant *mes_options.php*.
+
+Dans l'interface du site, dupliquez la rubrique modèle et renommez ce duplicatum avec l'année courante.
 
 # Options
 
