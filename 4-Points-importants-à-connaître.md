@@ -2,7 +2,7 @@
 
 À chaque rentrée scolaire, il faut préparer le site à accueillir une nouvelle année de travaux d'élèves.
 
-Plusieurs choses sont à préparer côté dév :
+Plusieurs choses sont à préparer :
 - changer les options de début/fin d'année dans le fichier mes_options.php
 - dans l'interface privée du site, dupliquez la rubrique modèle et renommez ce duplicatum avec l'année courante.
 - changer l' année du forum
