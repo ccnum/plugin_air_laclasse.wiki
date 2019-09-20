@@ -53,7 +53,7 @@ La modification se fait dans le fichier _air/footer.html_.
 
 Se connecter sur le compte Laclasse.com de chaque nouveau participant, aller sur la tuile "CCN" puis sur la tuile "AIR". Le compte est alors créé automatiquement sur le site AIR avec un profil de visiteur. 
 
-Sur l'interface privée du site AIR, se rendre sur la rubrique "Edition" > "auteurs" > lien "Afficher les visiteurs" et modifier le compte pour donner un droit d'administrateur restreint sur la rubrique de la nouvelle pour laquelle il doit écrire le chapitre 2. 
+Sur l'interface privée du site AIR, se rendre sur la rubrique "Edition" > "auteurs" > lien "Afficher les visiteurs" et modifier le compte pour donner un droit d'administrateur restreint sur la rubrique de la nouvelle pour laquelle il doit écrire le chapitre 2, renommer la "signature" avec le nom de l'auteur ou le nom du collège et joindre le picto d'une même couleur pour les auteurs d'un même collège en logo d'auteur.
 
 Pour les enseignants qui ont déjà participé au projet AIR, leur compte existe déjà sur le site AIR mais il faut supprimer les droits sur l'ancienne nouvelle  et restreindre les accès sur la nouvelle sur laquelle chacun travaillera.
 
