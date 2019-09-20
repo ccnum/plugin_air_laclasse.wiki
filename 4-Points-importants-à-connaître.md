@@ -64,4 +64,4 @@ Les articles de 5 chapitres inhérents à chaque nouvelle sont créés grâce au
 Sur les articles des 5 chapitres des 11 nouvelles de l'année, il faut retirer l'auteur par défaut et ajouter les comptes de chaque professeur en charge de la publication du chapitre correspondant.
 
 ## Publier le texte du chapitre 1
-Publier le texte du chapitre 1 de l'auteur dans la case "descriptif".
+Publier le texte du chapitre 1 de l'auteur dans la case "descriptif rapide".
