@@ -40,6 +40,8 @@ Le forum inhérent à chaque année est créé grâce à l'article XXXX-XXXX (an
 Le prologue inhérent à chaque année est créé grâce à l'article Prologue à la racine de chaque rubrique annuelle XXXX (année).
 Le mot de présentation inhérent à chaque année est créé grâce à l'article Présentation à la racine de chaque rubrique annuelle XXXX (année). Il convient de renseigner le texte de présentation et d'ajouter l'image de l'auteur en logo d'article.
 
+Le prologue ne s'affiche sur l'interface publique que si le mot de présentation a été publié.
+
 ## Liens espace doc
 
 Dans le pied de page du site se trouve un lien *Espace doc*, son url doit être modifiée chaque année (url donnée par Hélène).
