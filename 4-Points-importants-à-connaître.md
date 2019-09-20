@@ -10,6 +10,7 @@ Plusieurs choses sont à préparer :
 - mettre à jour le prologue et le mot de présentation
 - importer les comptes des nouveaux participants et attribuer les droits des participants sur les nouvelles du chapitre 2
 - renseigner les auteurs de chaque chapitre sur toutes les nouvelles
+- publier le texte du chapitre 1 sur l'article "1/Titre du chapitre" de chaque nouvelle de l'année XXXX
 
 ## Modifier *mes_options.php*
 
@@ -61,3 +62,6 @@ Pour les enseignants qui ont déjà participé au projet AIR, leur compte existe
 Les articles de 5 chapitres inhérents à chaque nouvelle sont créés grâce aux articles "X(chapitre)-Titre du chapitre à la racine de chaque rubrique de nouvelle (X(nouvelle).Histoire X), elle-mêmes à la racine de la rubrique annuelle XXXX (année).
 
 Sur les articles des 5 chapitres des 11 nouvelles de l'année, il faut retirer l'auteur par défaut et ajouter les comptes de chaque professeur en charge de la publication du chapitre correspondant.
+
+## Publier le texte du chapitre 1
+Publier le texte du chapitre 1 de l'auteur dans la case "descriptif".
