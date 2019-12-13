@@ -32,6 +32,12 @@ function balise_LECTURE_dist($p) {
 }
 ```
 
+## Nouvel utilisateur
+
+Typiquement, vous aurez des utilisateurs d'autres CCN inconnus sur air mais qui veulent s'y connecter.
+
+Allez dans l'interface d'[administration des visiteurs](https://air.laclasse.com/ecrire/?exec=visiteurs), cherchez dans la liste de visiteurs s'y trouvant la personne que vous souhaitez ajouter. Cliquez sur son utilisateur et modifiez-le à votre guise (changement de statut le plus souvent).
+
 ## Nouveau forum
 
 Le forum inhérent à chaque année est créé grâce à l'article XXXX-XXXX (années) à la racine de chaque rubrique annuelle XXXX (année)
