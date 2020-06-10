@@ -12,7 +12,7 @@ Plusieurs choses sont à préparer :
 - renseigner les auteurs de chaque chapitre sur toutes les nouvelles
 - publier le texte du chapitre 1 sur l'article "1/Titre du chapitre" de chaque nouvelle de l'année XXXX
 
-## Modifier *mes_options.php*
+## Modifier *mes_fonctions.php*
 
 ```php
 // Si balise_FIN_dist = false -> affichage de la grille sur la page d'accueil
@@ -31,6 +31,13 @@ function balise_LECTURE_dist($p) {
        return $p;
 }
 ```
+
+## Changer l'année d'affichage
+
+todo : rendre au clair
+Modifier thematiques.laclasse.com/www/sites/air.laclasse.com/config/mes_options.php
+
+
 
 ## Nouvel utilisateur
 
