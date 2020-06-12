@@ -3,7 +3,7 @@
 À chaque rentrée scolaire, il faut préparer le site à accueillir une nouvelle année de travaux d'élèves.
 
 Plusieurs choses sont à préparer :
-- changer les options de début/fin d'année dans le fichier mes_options.php
+- changer les options de début/fin d'année dans le fichier ~/thematiques.laclasse.com/www/sites/air.laclasse.com/config/mes_options.php
 - dans l'interface privée du site, dupliquez la rubrique modèle et renommez ce duplicatum avec l'année courante.
 - changer l' année du forum
 - changer annuellement le lien espace doc
@@ -32,10 +32,11 @@ function balise_LECTURE_dist($p) {
 }
 ```
 
-## Changer l'année d'affichage
+## Changer l'année par défaut sur la page d'accueil
 
-todo : rendre au clair
-Modifier thematiques.laclasse.com/www/sites/air.laclasse.com/config/mes_options.php
+Si cela a été oublié durant la mise en place de la nouvelle année, vous pouvez modifier l'année par défaut en modifiant le fichier ~/- changer les options de début/fin d'année dans le fichier ```~/thematiques.laclasse.com/www/sites/air.laclasse.com/config/mes_options.php```
+
+Deux modifications d'année doivent être apportées.
 
 
 
