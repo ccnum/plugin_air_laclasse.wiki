@@ -3,9 +3,9 @@
 À chaque rentrée scolaire, il faut préparer le site à accueillir une nouvelle année de travaux d'élèves.
 
 Plusieurs choses sont à préparer :
-- changer les options de début/fin d'année dans le fichier ~/thematiques.laclasse.com/www/sites/air.laclasse.com/config/mes_options.php
+- changer les options de début/fin d'année dans le fichier ~/thematiques.laclasse.com/www/sites/air.laclasse.com/squelettes/mes_options.php
 - dans l'interface privée du site, dupliquez la rubrique modèle et renommez ce duplicatum avec l'année courante.
-- changer l' année du forum
+- changer l'année du forum
 - changer annuellement le lien espace doc
 - mettre à jour le prologue et le mot de présentation
 - importer les comptes des nouveaux participants et attribuer les droits des participants sur les nouvelles du chapitre 2
