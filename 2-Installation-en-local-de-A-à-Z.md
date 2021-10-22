@@ -208,6 +208,26 @@ page*. **Attention, le chargement sera plus long que d'habitude, SPIP recréera 
 
 Copiez le fichier *mes_options.php.dist* du dépôt dans le répertoire /config du site en le renommant *mes_options.php*.
 
+### Modifier les paramètres de la modalbox
+
+Dans l'interface admin (`/ecrire`), allez dans le menu `Squelettes` puis dans le sous-menu `Boîte Multimédia`.
+De nombreuses options sont à modifier ici.
+
+![SPIP CCN AIR configuration mediabox](img/config_mediabox.png "SPIP CCN AIR configuration mediabox")
+
+![SPIP CCN AIR configuration mediabox](img/config_mediabox_2.png "SPIP CCN AIR configuration mediabox")
+
+Voici le contenu textuel des deux premiers pour pouvoir copier/coller facilement :
+```text
+# En général :
+.mediabox
+# En galerie :
+.script-texte img,#documents_portfolio a[type='image/jpeg'],#documents_portfolio a[type='image/png'],#documents_portfolio a[type='image/gif']
+```
+
+Ces configorations de la boîte multimédia sont obligatoires pour permettre le bon fonctionnement des connexions des
+utilisateurs.
+
 # Options
 
 ## Réglage des liens
