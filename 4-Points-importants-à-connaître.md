@@ -12,6 +12,8 @@ Plusieurs choses sont à préparer :
 - renseigner les auteurs de chaque chapitre sur toutes les nouvelles
 - publier le texte du chapitre 1 sur l'article "1/Titre du chapitre" de chaque nouvelle de l'année XXXX
 
+ATTENTION : depuis 2021 la manière de faire le changement d'affichage et bascule de fin d'année a changé. Cela se fait depuis le backoffice SPIP en ajoutant ou retirant le mot-clef 'annee_en_ecriture' de la rubrique de l'année en cours
+ 
 ## Modifier *mes_fonctions.php*
 
 ```php
