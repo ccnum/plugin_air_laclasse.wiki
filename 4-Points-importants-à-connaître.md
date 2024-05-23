@@ -1,5 +1,12 @@
 # Bascule du mode écriture à publication
-**ATTENTION : depuis 2021 la manière de faire le changement d'affichage et bascule de fin d'année a changé. Cela se fait depuis le backoffice SPIP en ajoutant ou retirant le mot-clef 'annee_en_ecriture' de la rubrique de l'année en cours**
+1. Changement de mode 
+**ATTENTION** Depuis 2021 la manière de faire le changement d'affichage et bascule de fin d'année a changé. Cela se fait depuis le backoffice SPIP en ajoutant ou retirant le mot-clef 'annee_en_ecriture' de la rubrique de l'année en cours
+Les informations et manipulation de code citées en dessous sont peut être obsolètes et à vérifier.
+
+2. Publication des nouvelles 
+Pour publier les nouvelles terminées, joindre à la rubrique liée à chaque histoire : 
+- le pdf de la nouvelle (en tant que document joint)
+- l'image de la couverture en tant que logo de la rubrique
 
 # Création d'une nouvelle année
 
