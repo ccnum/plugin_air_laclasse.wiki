@@ -1,6 +1,6 @@
 # Bascule du mode écriture à publication
-1. Changement de mode 
-**ATTENTION** Depuis 2021 la manière de faire le changement d'affichage et bascule de fin d'année a changé. Cela se fait depuis le backoffice SPIP en ajoutant ou retirant le mot-clef 'annee_en_ecriture' de la rubrique de l'année en cours
+1. Changement de "mode" 
+**Depuis 2021** la manière de faire le changement d'affichage et bascule de fin d'année a changé. Cela se fait depuis le backoffice SPIP en ajoutant ou retirant le mot-clef 'annee_en_ecriture' de la rubrique de l'année en cours
 Les informations et manipulation de code citées en dessous sont peut être obsolètes et à vérifier.
 
 2. Publication des nouvelles 
